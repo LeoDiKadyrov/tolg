@@ -1,0 +1,38 @@
+[gd_scene load_steps=2 format=3 uid="uid://ej0v62iej2y6"]
+
+[ext_resource type="Script" uid="uid://c5t7tdnxn0snw" path="res://chat_interface.gd" id="1_0x0x0"]
+
+[node name="ChatInterface" type="CanvasLayer"]
+script = ExtResource("1_0x0x0")
+
+[node name="ChatContainer" type="VBoxContainer" parent="."]
+offset_left = 20.0
+offset_top = 508.0
+offset_right = 370.0
+offset_bottom = 628.0
+
+[node name="Background" type="ColorRect" parent="ChatContainer"]
+layout_mode = 2
+color = Color(0, 0, 0, 0.9)
+
+[node name="ChatHeader" type="HBoxContainer" parent="ChatContainer"]
+layout_mode = 2
+
+[node name="ChatTitle" type="Label" parent="ChatContainer/ChatHeader"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Chat"
+horizontal_alignment = 1
+
+[node name="ToggleButton" type="Button" parent="ChatContainer/ChatHeader"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "▼"
+
+[node name="ChatMessages" type="ScrollContainer" parent="ChatContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MessageList" type="VBoxContainer" parent="ChatContainer/ChatMessages"]
+layout_mode = 2
+size_flags_horizontal = 3
